@@ -3,53 +3,87 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Forfeit Finder — Minnesota tax-forfeited land</title>
-  <meta name="description" content="Forfeit Finder brings the tax-forfeited land Minnesota counties offer for sale into one list, linked back to each county's own page.">
+  <title>Forfeit Finder: Minnesota tax-forfeited land for sale</title>
+  <meta name="description" content="Forfeit Finder collects the tax-forfeited land Minnesota counties have for sale into one list, with a link to each county's own page.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-<header class="masthead">
-  <a class="brand" href="/">
-    <span class="brand-mark">§</span> FORFEIT&nbsp;FINDER
-    <span class="brand-sub">Minnesota tax-forfeited land</span>
-  </a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><svg viewBox="-1.5 -1.5 43 43" aria-hidden="true"><rect x="0" y="0" width="10" height="10"/><rect x="10" y="0" width="10" height="10"/><rect x="20" y="0" width="10" height="10"/><rect class="hit" x="30" y="0" width="10" height="10"/><rect x="0" y="10" width="10" height="10"/><rect x="10" y="10" width="10" height="10"/><rect x="20" y="10" width="10" height="10"/><rect x="30" y="10" width="10" height="10"/><rect x="0" y="20" width="10" height="10"/><rect x="10" y="20" width="10" height="10"/><rect x="20" y="20" width="10" height="10"/><rect x="30" y="20" width="10" height="10"/><rect x="0" y="30" width="10" height="10"/><rect x="10" y="30" width="10" height="10"/><rect x="20" y="30" width="10" height="10"/><rect x="30" y="30" width="10" height="10"/></svg> Forfeit Finder</a>
+    <nav><a href="mailto:data@forfeitfinder.com">data@forfeitfinder.com</a></nav>
+  </div>
 </header>
-<main>
-  <section class="hero">
-    <h1>Every county's forfeited land, <em>in one list.</em></h1>
-    <p class="lede">Minnesota's counties sell the land that forfeits for unpaid
-      taxes, and each one posts its own list, in its own format, on its own
-      schedule. Forfeit Finder brings those lists together into one current
-      list, so buyers can find the land in one place.</p>
-    <p class="stamp">The listing is not open yet</p>
+
+<main class="wrap">
+  <section class="lead">
+    <h1>Minnesota tax-forfeited land for sale, in one list</h1>
+    <p>When property taxes go unpaid long enough, the land forfeits to the
+      state and the county sells it. Each county posts its own list, in its
+      own format and on its own schedule.</p>
+    <p>Forfeit Finder checks them every morning and puts what's for sale in
+      one list. <span class="soft">It isn't open yet.</span></p>
   </section>
 
-  <article class="deed">
-    <h2>How it works</h2>
-    <ul>
-      <li>Every morning we read the public tax-forfeited land pages, sale
-        notices and auction listings that counties publish.</li>
-      <li>Every parcel we list links back to the county's own page. The
-        county is the record: always confirm with the county before you
-        bid or buy.</li>
-      <li>When a county's page doesn't say what's still for sale, we ask
-        the county rather than guess.</li>
-    </ul>
+  <h2>Examples from the list</h2>
+  <p class="caption">As they stood on December 4, 2026. Always check with the county.</p>
+  <ul class="list">
+    <li class="item">
+      <div class="what"><div class="legal">Lot 16, Lakeshore Acres</div>
+        <div class="facts">Aitkin County. Section 23, Township 49, Range 23. 4.96 acres.</div></div>
+      <div class="money"><span class="price">$15,000</span><span class="sale">Auction Jan 8</span></div>
+    </li>
+    <li class="item">
+      <div class="what"><div class="legal">Southeast quarter of the southwest quarter</div>
+        <div class="facts">Itasca County. Section 14, Township 57, Range 23.</div></div>
+      <div class="money"><span class="price">$43,500</span><span class="sale">Online, ends Jan 13</span></div>
+    </li>
+    <li class="item">
+      <div class="what"><div class="legal">370 by 308 feet in the SW of the SE</div>
+        <div class="facts">Aitkin County. Section 31, Township 48, Range 23. 2.62 acres.</div></div>
+      <div class="money"><span class="price">$103,600</span><span class="sale">Auction Jan 8</span></div>
+    </li>
+    <li class="item">
+      <div class="what"><div class="legal">200 NE 2nd St, Cohasset</div>
+        <div class="facts">Itasca County. Section 10, Township 55, Range 26.</div></div>
+      <div class="money"><span class="price">$5,443</span><span class="sale otc">Over the counter</span></div>
+    </li>
+    <li class="item">
+      <div class="what"><div class="legal">Part of the northeast quarter, Cannon Falls Township</div>
+        <div class="facts">Goodhue County. Section 4, Township 112, Range 17.</div></div>
+      <div class="money"><span class="price">$200</span><span class="sale otc">Over the counter</span></div>
+    </li>
+  </ul>
 
-    <h2>For county staff</h2>
-    <p>If you've had an email from us, it's because we want what we show for
-      your county to be accurate. If you've seen our crawler in your server
-      logs, <a href="/bot/">here is what it reads and how</a>.</p>
-    <p>Questions, corrections, or a request to read your site differently:
-      <a href="mailto:data@forfeitfinder.com">data@forfeitfinder.com</a>.
-      A person reads it.</p>
-  </article>
+  <div class="two">
+    <section>
+      <h2>How it works</h2>
+      <ul>
+        <li>Each morning we read the counties' tax-forfeited land pages, their
+          sale notices, and the auction sites counties sell on, like MnBid and
+          Public Surplus.</li>
+        <li>Every listing links to the county's page. The county's list is the
+          official one, so check with them before you bid or buy.</li>
+        <li>If a county's page doesn't make clear what's still for sale, we
+          contact the county and ask.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>For county staff</h2>
+      <p>If we've emailed you, it's because we want our listings for your
+        county to be right. If you've seen <code>ForfeitFinder/1.0</code> in
+        your server logs, that's our crawler; <a href="/bot/">here's what it
+        reads and how</a>.</p>
+      <p>Questions or corrections:
+        <a href="mailto:data@forfeitfinder.com">data@forfeitfinder.com</a></p>
+    </section>
+  </div>
 </main>
-<footer class="colophon">
-  <div>Compiled from county records and auction platforms. Always verify with
-    the county before bidding.</div>
-  <div class="colophon-meta">Forfeit Finder · not affiliated with any county or the State of Minnesota
-    · <a href="mailto:data@forfeitfinder.com">data@forfeitfinder.com</a></div>
+
+<footer>
+  <div class="wrap">Forfeit Finder is not affiliated with any Minnesota county or
+    the State of Minnesota.</div>
 </footer>
 </body>
 </html>

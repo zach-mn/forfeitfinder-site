@@ -6,5 +6,7 @@ scraper's User-Agent can name. The `/bot/` text is the web app's
 `webapp/templates/bot.html`, and both must stay true of the scraper's
 `mn_land/fetch.py`.
 
-Fonts: Big Shoulders and Spline Sans Mono, SIL Open Font License 1.1
-(`fonts/OFL-*.txt`).
+Design: option C5 of the 2026-12-04 design options. The mark is a section
+of land split into sixteen 40-acre quarter-quarters, one filled (also
+`favicon.svg`). Font: Hanken Grotesk, SIL Open Font License 1.1
+(`fonts/OFL-hanken-grotesk.txt`).
