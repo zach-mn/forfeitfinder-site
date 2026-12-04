@@ -1,70 +1,99 @@
-/* Forfeit Finder's holding site. Colors are the web app's (CountyScraper
-   webapp/static/style.css); text is in the system font, and Big Shoulders
-   is used only for the name. */
+/* Forfeit Finder's holding site (design option C5, 2026-12-04).
+
+   The mark is a section of land split into sixteen 40-acre quarter-
+   quarters, one filled: the grid every Minnesota legal description is
+   written against. Hanken Grotesk (fonts/, SIL OFL 1.1), white, teal. */
 
 @font-face {
-  font-family: 'Big Shoulders';
+  font-family: 'Hanken Grotesk';
   font-style: normal;
   font-weight: 400 800;
   font-display: swap;
-  src: url(/fonts/big-shoulders.woff2) format('woff2');
+  src: url(/fonts/hanken-grotesk.woff2) format('woff2');
 }
 
 :root {
-  --paper: #faf7ee;
-  --ink: #22271f;
-  --ink-soft: #5c6154;
-  --forest: #1d3b2a;
-  --forest-deep: #142b1e;
-  --blaze: #e2571b;
-  --rule: #d9d2bd;
+  --white: #ffffff;
+  --ink: #1b1f24;
+  --ink-soft: #5b636d;
+  --teal: #0f5c63;
+  --teal-deep: #0a4248;
+  --line: #e3e6ea;
 }
 
 * { box-sizing: border-box; }
 
 body {
-  margin: 0;
-  background: var(--paper);
-  color: var(--ink);
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  font-size: 17px;
-  line-height: 1.6;
-  border-top: 4px solid var(--blaze);
+  margin: 0; background: var(--white); color: var(--ink);
+  font: 400 17px/1.6 "Hanken Grotesk", system-ui, sans-serif;
 }
 
-.wrap { max-width: 680px; margin: 0 auto; padding: 0 20px; }
+a { color: var(--teal); text-underline-offset: 2px; }
+a:hover { color: var(--teal-deep); }
+a:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
 
-a { color: var(--forest); }
-a:hover { color: var(--blaze); }
+.wrap { max-width: 980px; margin: 0 auto; padding: 0 24px; }
 
-header { padding: 24px 0 20px; border-bottom: 1px solid var(--rule); }
-.name {
-  font-family: "Big Shoulders", "Arial Narrow", sans-serif;
-  font-weight: 800; font-size: 28px; letter-spacing: .03em;
-  color: var(--forest-deep); text-decoration: none;
+/* header */
+.top .wrap {
+  display: flex; align-items: center; justify-content: space-between;
+  padding-top: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--line);
 }
+.brand {
+  display: flex; align-items: center; gap: 12px; text-decoration: none;
+  color: var(--ink); font-weight: 800; font-size: 21px; letter-spacing: -.015em;
+}
+.brand svg { width: 40px; height: 40px; flex: none; }
+.brand rect { fill: var(--white); stroke: var(--ink); stroke-width: 1.2; }
+.brand .hit { fill: var(--teal); }
+.top nav { font-size: 15px; }
 
-main { padding: 8px 0 40px; }
-
+/* text */
+.lead { padding: 64px 0 16px; max-width: 700px; }
+.lead p { font-size: 18px; }
+.text { max-width: 700px; padding: 48px 0 0; }
 h1 {
-  font-size: 32px; line-height: 1.2; color: var(--forest-deep);
-  margin: 32px 0 16px;
+  font-size: 48px; line-height: 1.06; letter-spacing: -.03em;
+  font-weight: 700; margin: 0 0 20px;
 }
-h2 {
-  font-size: 20px; color: var(--forest-deep);
-  margin: 36px 0 8px;
-}
-
-ul { padding-left: 1.2em; }
-li { margin: 6px 0; }
-
+.text h1 { font-size: 40px; }
+h2 { font-size: 22px; font-weight: 600; letter-spacing: -.01em; margin: 56px 0 6px; }
+.text h2 { margin-top: 40px; }
+p { margin: 0 0 12px; }
+ul { padding-left: 1.1em; margin: 0 0 12px; }
+li { margin: 0 0 10px; }
+.soft { color: var(--ink-soft); }
+.caption { color: var(--ink-soft); font-size: 15px; margin: 0 0 16px; }
 code {
-  font-family: ui-monospace, Consolas, monospace;
-  font-size: 14px; background: #f0ead9; padding: 1px 4px;
-  overflow-wrap: anywhere;
+  font-family: ui-monospace, Consolas, monospace; font-size: 14px;
+  background: #f1f3f5; padding: 1px 4px; overflow-wrap: anywhere;
 }
 
-footer {
-  border-top: 1px solid var(--rule); padding: 16px 0 40px;
-  font-size: 14px; color: var(--ink-soft);
+/* listings */
+.list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
+.item {
+  display: grid; grid-template-columns: 1fr auto; gap: 20px; align-items: center;
+  padding: 16px 4px; border-bottom: 1px solid var(--line); margin: 0;
+}
+.what { min-width: 0; }
+.legal { font-weight: 600; font-size: 17px; line-height: 1.35; }
+.facts { color: var(--ink-soft); font-size: 15px; }
+.money { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.price { font-size: 20px; font-weight: 600; display: block; }
+.sale { font-size: 14px; color: var(--teal); font-weight: 500; }
+.sale.otc { color: var(--ink-soft); }
+
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 56px; }
+
+footer { margin-top: 72px; border-top: 1px solid var(--line); }
+footer .wrap { padding-top: 20px; padding-bottom: 36px; font-size: 14px; color: var(--ink-soft); }
+
+@media (max-width: 720px) {
+  h1 { font-size: 34px; }
+  .text h1 { font-size: 32px; }
+  .top nav { display: none; }
+  .item { grid-template-columns: 1fr; gap: 6px; }
+  .money { text-align: left; }
+  .price { display: inline; margin-right: 8px; font-size: 18px; }
+  .two { grid-template-columns: 1fr; }
 }
