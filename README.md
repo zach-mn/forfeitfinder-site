@@ -10,3 +10,7 @@ Design: option C5 of the 2026-12-04 design options. The mark is a section
 of land split into sixteen 40-acre quarter-quarters, one filled (also
 `favicon.svg`). Font: Hanken Grotesk, SIL Open Font License 1.1
 (`fonts/OFL-hanken-grotesk.txt`).
+
+Pages tells browsers to cache files for 10 minutes, so a browser can pair a
+new page with the stylesheet it saved before. When `style.css` changes,
+change the `?v=` date on its `<link>` in every page to match.
