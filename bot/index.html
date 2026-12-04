@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About our crawler — Forfeit Finder</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<!-- The same text as CountyScraper webapp/templates/bot.html, which must stay
+     true of mn_land/fetch.py: change one, change the others. -->
+<header class="masthead">
+  <a class="brand" href="/">
+    <span class="brand-mark">§</span> FORFEIT&nbsp;FINDER
+    <span class="brand-sub">Minnesota tax-forfeited land</span>
+  </a>
+</header>
+<main>
+<article class="deed">
+  <h1>About our crawler</h1>
+  <p>If you found <code>ForfeitFinder/1.0</code> in your server logs, that is
+    us. Forfeit Finder compiles the tax-forfeited land Minnesota counties
+    offer for sale into one list, so buyers can find it in one place. The
+    counties remain the record: every listing links back to the county's own
+    page.</p>
+
+  <h2>What it reads</h2>
+  <ul>
+    <li>Each county's public tax-forfeited land page, and the sale lists and
+      notices it links to (web pages and PDFs).</li>
+    <li>Public map layers a county publishes for its forfeited parcels.</li>
+    <li>The auction platforms counties sell on.</li>
+  </ul>
+  <p>It doesn't log in, submit forms, or read anything that isn't public.</p>
+
+  <h2>How it reads</h2>
+  <ul>
+    <li>Once a day, starting around 5:00 AM Central.</li>
+    <li>One request at a time, at least 1.5 seconds apart.</li>
+    <li>When a site refuses it (a block page, a challenge, or a 403, 429 or
+      503 from a bot manager), it stops for the day. It doesn't try to get
+      around a block.</li>
+    <li>Other failed requests are tried at most three times, with a pause
+      between attempts.</li>
+  </ul>
+  <p>It identifies itself as
+    <code>ForfeitFinder/1.0 (Minnesota tax-forfeited land; data@forfeitfinder.com)</code>.</p>
+
+  <h2>Contact</h2>
+  <p>To ask us to read less, read a different page, or stop, email
+    <a href="mailto:data@forfeitfinder.com">data@forfeitfinder.com</a>. A
+    person reads it, and we'll do what you ask.</p>
+</article>
+</main>
+<footer class="colophon">
+  <div class="colophon-meta">Forfeit Finder · not affiliated with any county or the State of Minnesota
+    · <a href="/">Home</a></div>
+</footer>
+</body>
+</html>
