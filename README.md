@@ -6,5 +6,5 @@ scraper's User-Agent can name. The `/bot/` text is the web app's
 `webapp/templates/bot.html`, and both must stay true of the scraper's
 `mn_land/fetch.py`.
 
-Fonts: Big Shoulders and Spline Sans Mono, SIL Open Font License 1.1
-(`fonts/OFL-*.txt`).
+Text is in the system font. Big Shoulders sets the name only, SIL Open Font
+License 1.1 (`fonts/OFL-big-shoulders.txt`).
